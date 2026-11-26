@@ -1,6 +1,16 @@
 window.CLUB_CONTENT = {
   "schedule": [
     {
+      "id": "SCH-17",
+      "day": "Понедельник",
+      "time": "10:30:00",
+      "direction": "Капоэйра",
+      "coach": "Валерий",
+      "age": "7+",
+      "description": "10:30–11:30. Утренняя группа",
+      "studentNote": ""
+    },
+    {
       "id": "SCH-01",
       "day": "Понедельник",
       "time": "16:00:00",
@@ -121,6 +131,16 @@ window.CLUB_CONTENT = {
       "studentNote": ""
     },
     {
+      "id": "SCH-18",
+      "day": "Пятница",
+      "time": "10:30:00",
+      "direction": "Капоэйра",
+      "coach": "Валерий",
+      "age": "7+",
+      "description": "10:30–11:30. Утренняя группа",
+      "studentNote": ""
+    },
+    {
       "id": "SCH-13",
       "day": "Пятница",
       "time": "16:00:00",
@@ -164,7 +184,7 @@ window.CLUB_CONTENT = {
   "tariffs": [],
   "faq": [],
   "cutoff": "2026-11-01",
-  "sourceDate": "2026-11-11",
+  "sourceDate": "2026-11-26",
   "timeZone": "Asia/Magadan",
   "pricingPublished": false
 };
